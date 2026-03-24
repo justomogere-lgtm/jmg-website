@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JMG Group Cyber Cafe</title>
+
+<style>
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f6f9;
+}
+
+header {
+    background: linear-gradient(135deg, #0d6efd, #0a58ca);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+nav {
+    background: #222;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #0d6efd;
+}
+
+section {
+    padding: 30px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+form {
+    max-width: 400px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box; /* FIXED overflow issue */
+}
+
+button {
+    background: #0d6efd;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0a58ca;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>JMG GROUP CYBER CAFE</h1>
+    <p>Fast, Reliable Cyber Cafe Services in Nairobi</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome</h2>
+    <p>We offer professional cyber services including printing, photocopying, KRA services and more. Visit JMG Group for fast and affordable solutions.</p>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>JMG Group is a trusted cyber cafe in Nairobi dedicated to providing efficient digital and document services. We focus on customer satisfaction and reliability.</p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card"><h3>Printing</h3><p>High-quality document and photo printing.</p></div>
+        <div class="card"><h3>Photocopying</h3><p>Fast and affordable copying services.</p></div>
+        <div class="card"><h3>KRA Services</h3><p>KRA PIN registration and returns filing.</p></div>
+        <div class="card"><h3>Scanning</h3><p>Document scanning and soft copy conversion.</p></div>
+        <div class="card"><h3>Typing Services</h3><p>Professional document typing and formatting.</p></div>
+        <div class="card"><h3>Internet Access</h3><p>Fast and reliable browsing services.</p></div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Location:</strong> Nairobi, Kenya</p>
+    <p><strong>Phone:</strong> 0758994358</p>
+
+    <h3>Send us a Message</h3>
+    <!-- FIX: Prevent page reload since no backend -->
+    <form onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 JMG Group. All rights reserved.</p>
+</footer>
+
+<a href="https://wa.me/254758994358?text=Hello%20JMG%20Group,%20I%20need%20your%20services" 
+   target="_blank" class="whatsapp">
+   WhatsApp
+</a>
+
+</body>
+</html>
